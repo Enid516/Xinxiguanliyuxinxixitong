@@ -160,16 +160,27 @@
               "icon": "lucide-list",
               "title": "04183概率论与数理统计（经管类）速记宝典 的大纲"
             }
+          },
+          {
+            "id": "550575bba40843ba",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -179,7 +190,7 @@
       "bases:新建数据库": false
     }
   },
-  "active": "5f938bcabd0dafff",
+  "active": "a5efa90dae432a51",
   "lastOpenFiles": [
     "13013高级语言程序设计/13013高级语言程序设计课程 速记宝典.md",
     "04183概率论与数理统计（经管类）/概率论与数理统计.md",
