@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "7b000fbd97ad81a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f01b3f0189f9c31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5f938bcabd0dafff",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "82ebf26005f7ca6c",
+    "type": "split",
+    "children": [
+      {
+        "id": "29d1bf49e29b188c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a5efa90dae432a51",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "b90bf761bee05539",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "c65308e77d62f1b7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8ea358dba46c8ad8",
+    "type": "split",
+    "children": [
+      {
+        "id": "b38ba0151213ff8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "446c074795f54edb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "04183概率论与数理统计（经管类）速记宝典.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "04183概率论与数理统计（经管类）速记宝典 的反向链接列表"
+            }
+          },
+          {
+            "id": "0f84d458ab0c26f4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "04183概率论与数理统计（经管类）速记宝典.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "04183概率论与数理统计（经管类）速记宝典 的出链列表"
+            }
+          },
+          {
+            "id": "22d279a39d32a310",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "2d5435184e764684",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "928667cd4fabf304",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "04183概率论与数理统计（经管类）速记宝典.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "04183概率论与数理统计（经管类）速记宝典 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "5f938bcabd0dafff",
+  "lastOpenFiles": [
+    "13013高级语言程序设计/13013高级语言程序设计课程 速记宝典.md",
+    "04183概率论与数理统计（经管类）/概率论与数理统计.md",
+    "04183概率论与数理统计（经管类）/04183概率论与数理统计（经管类）速记宝典.md",
+    "2026-03-24.md",
+    "概率论与数理统计.md",
+    "04183概率论与数理统计（经管类）",
+    "新建文件夹",
+    "attachment/Pasted image 20260324102002.png",
+    "attachment",
+    "13013高级语言程序设计/attachment/Pasted image 20260324101639.png",
+    "13013高级语言程序设计/attachment",
+    "Pasted image 20260324101153.png",
+    "Pasted image 20260324101146.png",
+    "13013高级语言程序设计/attachments/Pasted image 20260324101427.png",
+    "13013高级语言程序设计/attachments",
+    "attachments/Pasted image 20260324100903.png",
+    "04183概率论与数理统计（经管类）速记宝典.md",
+    "attachments",
+    "13013高级语言程序设计/目录结构/考点大纲.canvas",
+    "Pasted image 20260313135949.png",
+    "Pasted image 20260305164903.png",
+    "日记/2026-03-24.md",
+    "日记",
+    "日记/2026-03-05.md",
+    "未命名.base",
+    "13013高级语言程序设计/目录结构",
+    "13013高级语言程序设计"
+  ]
+}
