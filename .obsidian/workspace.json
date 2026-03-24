@@ -11,10 +11,14 @@
             "id": "5f938bcabd0dafff",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "04183概率论与数理统计（经管类）/04183概率论与数理统计（经管类）速记宝典.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "04183概率论与数理统计（经管类）速记宝典"
             }
           }
         ]
@@ -152,7 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "04183概率论与数理统计（经管类）速记宝典.md",
+                "file": "04183概率论与数理统计（经管类）/04183概率论与数理统计（经管类）速记宝典.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -176,7 +180,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
